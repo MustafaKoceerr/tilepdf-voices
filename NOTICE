@@ -1,0 +1,20 @@
+tilepdf-voices: tr-ema-1
+Licensed under the Apache License, Version 2.0 (see LICENSE).
+
+The voice in this package is synthetic (AI-generated). Its author states that it is
+not a real person's voice.
+
+This package redistributes, unmodified, files from:
+
+- ema-lightning-onnx-half by oneryalcin, Apache-2.0: text.onnx, sound.onnx,
+  decoder.onnx, meta.json at revision bf800d8033d168f49fc73ea9e673a9b27ea58dc6.
+  https://huggingface.co/oneryalcin/ema-lightning-onnx-half
+  (weights stored as float16 and cast back to float32 when a graph loads)
+
+which is a modified form of:
+
+- ema-lightning-onnx by ozcancelik, Apache-2.0: the weights converted to ONNX and
+  split into text, sound and decoder graphs.
+  https://huggingface.co/ozcancelik/ema-lightning-onnx
+- EMA Lightning model weights by canberkkkkkk, Apache-2.0.
+  https://huggingface.co/canberkkkkkk/ema-lightning
